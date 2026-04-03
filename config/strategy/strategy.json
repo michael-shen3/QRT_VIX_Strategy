@@ -1,0 +1,6 @@
+{
+  "top_vol_count": 200,
+  "bottom_vol_count": 100,
+  "fundamental_percentile": 0.50,
+  "technical_percentile": 0.50
+}

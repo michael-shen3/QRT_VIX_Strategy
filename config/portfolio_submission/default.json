@@ -1,0 +1,22 @@
+{
+  "_comment_1": "Copy this file to group.json and fill in the fields once. Keep values simple strings.",
+
+  "group_id": "YOUR_GROUP_ID",
+  "_comment_2": "group_id must match: [A-Z0-9_]{2,25} (uppercase letters, numbers, underscore). Example: GRP20",
+
+  "region": "AMER",
+  "_comment_3": "[RESTRICTED VALUE IN [AMER or EMEA]] Region must be either AMER or EMEA.",
+
+  "output_dir": "./out",
+  "_comment_4": "[Better NOT TO MODIFY] Local output directory for generated targets CSV. Default under ./out folder.",
+
+  "sftp_host": "sftp.qrt.cloud",
+  "sftp_port": 22,
+  "_comment_5": "[DO NOT MODIFY] SFTP settings provided by Qube.",
+
+  "sftp_username": "YOUR_SFTP_USERNAME",
+  "_comment_6": "[MUST MODIFY!] Your SFTP username provided by Qube.",
+
+  "private_key_path": "~/.ssh/YOUR_TEAM_PRIVATE_KEY",
+  "_comment_7": "Full path to your private SSH key. Example ~/.ssh/XXXX_id_rsa, not the .pub file"
+}

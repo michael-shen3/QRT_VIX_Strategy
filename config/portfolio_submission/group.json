@@ -1,0 +1,10 @@
+{
+  "_comment": "Example Team 20 config. Edit group_id, region, sftp_username and, private_key_path.",
+  "group_id": "ICL12",
+  "region": "AMER",
+  "output_dir": "./out",
+  "sftp_host": "sftp.qrt.cloud",
+  "sftp_port": 22,
+  "sftp_username": "q9563",
+  "private_key_path": "/Users/smithereen/Desktop/icl12_id_rsa"
+}
